@@ -9,7 +9,7 @@ compile: $(BUILD_DIR)
 
 .PHONY: test
 test: $(BUILD_DIR)
-	meson test -C $(BUILD_DIR) --suite unit --suite $(SUBPROJECT)
+	meson test -C $(BUILD_DIR) --suite unit --suite $(SUBPROJECT) --print-errorlogs
 
 .PHONY: test-smoke
 test-smoke: $(BUILD_DIR)
